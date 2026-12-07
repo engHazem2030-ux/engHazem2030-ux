@@ -1,8 +1,10 @@
-<h1 align="center">Hey , I'm Hazem Bekhet</h1>
+
+<h1 align="center">Hey, I'm Hazem Bekhet</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&pause=1000&color=00FFFF&center=true&vCenter=true&width=700&height=70&lines=AI%20Automation%20Engineer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&pause=1000&color=00FFFF&center=true&vCenter=true&width=800&height=70&lines=AI+Automation+Engineer;AI+Agents+Developer" alt="Typing SVG" />
 </p>
+
 
 <p align="center">
     <a href="https://komarev.com/ghpvc/?username=proghazem2030-debug&style=flat&color=3010A0">
@@ -35,6 +37,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/-n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
+  <img src="https://img.shields.io/badge/-RAG-6A0DAD?style=for-the-badge&logoColor=white" alt="RAG"/>
   <img src="https://img.shields.io/badge/-Claude-D97753?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude"/>
   <img src="https://img.shields.io/badge/-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
   <img src="https://img.shields.io/badge/-APIs%20Integration-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="APIs"/>
